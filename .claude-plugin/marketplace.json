@@ -1,0 +1,7 @@
+{
+  "name": "martibook-skills",
+  "owner": { "name": "martibook" },
+  "plugins": [
+    { "name": "my", "source": "./plugins/my", "description": "Personal skills" }
+  ]
+}
